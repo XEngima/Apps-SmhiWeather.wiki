@@ -1,9 +1,9 @@
-# Welcome to the SmhiWeather wiki!
-The SmhiWeather NuGet is a .NET Standard API that allows .NET developers a convenient access to SMHI's weather forecast service.
+# SmhiWeather
+The SmhiWeather namespace is a .NET Standard API that allows .NET developers a convenient access to SMHI's weather forecast service.
 
 ## The Smhi Object
 The main object in the package is the Smhi object that has the following two methods:
-* **GetForecast **- Gets the forecast for 10 days ahead.
+* **GetForecast** - Gets the forecast for 10 days ahead.
 * **GetCurrentWeather** - Gets the time serie from the forecast that applies to now.
 
 ## Example
