@@ -31,6 +31,9 @@ namespace MyConsoleApp
 
 ```
 
+## General information
+The classes in this API are directly parsed from the Json object returned by the SMHI service. All object properties starting with a lowercase letter has that exact name in the Json stream. All object properties starting with a capital letter, however, are extended properties and shorthand properties to increase the usability.
+
 ## About the SMHI service
 SMHI's own documentation on weather parameters can be found here:
 [https://opendata.smhi.se/apidocs/metfcst/parameters.html](https://opendata.smhi.se/apidocs/metfcst/parameters.html)
