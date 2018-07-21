@@ -1,4 +1,3 @@
-# SmhiWeather
 The SmhiWeather namespace is a .NET Standard API that allows .NET developers a convenient access to SMHI's weather forecast service.
 
 ## The Smhi Object
